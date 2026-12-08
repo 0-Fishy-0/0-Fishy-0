@@ -1,5 +1,4 @@
-## 0-Fishy-0
-I build things to understand how they work. Sometimes they even work.
+###### I build things to understand how they work. Sometimes they even work.
 
 #### Currently building
 - Bloop - A fast, native emoji picker for Linux.
